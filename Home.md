@@ -1,0 +1,12 @@
+##
+Hello and welcome!  First and foremost, this is an unofficial Ixia project repository. This repository contains IxNetwork a\
+nd IxLoad ReST API Python modules and sample scripts to demonstrate the ReST API usage.
+
+For everything else on Ixia automation, visit: [http://www.ixiaautomation.com](http://www.ixiaautomation.com)
+
+Repository change history:
+
+>[01/02/2018: 8.40 ReST API changes](/hubogee/Ixia/wiki/IxNetwork-Change-Logs/#1/2/2018:-8.40-ReST-API-changes)<br>
+>[12/16/2017: configTrafficItem parameter enhancements](/hubogee/Ixia/wiki/IxNetwork-Change-Logs/#12/16/2017:-configTraffic\
+Item-parameter-changed)
+
