@@ -6,6 +6,6 @@ For everything else on Ixia automation, visit: [http://www.ixiaautomation.com](h
 
 Repository change history:
 
->[01/02/2018: 8.40 ReST API changes](/ixiaautomation/wiki/IxNetwork-Change-Logs/#1/2/2018:-8.40-ReST-API-changes)<br>
->[12/16/2017: configTrafficItem parameter enhancements](/ixiaautomation/wiki/IxNetwork-Change-Logs/#12/16/2017:-configTrafficItem-parameter-changed)
+>[01/02/2018: 8.40 ReST API changes](/ixiaautomation/IxNetwork/wiki/IxNetwork-Change-Logs/#1/2/2018:-8.40-ReST-API-changes)<br>
+>[12/16/2017: configTrafficItem parameter enhancements](/ixiaautomation/IxNetwork/wiki/IxNetwork-Change-Logs/#12/16/2017:-configTrafficItem-parameter-changed)
 
