@@ -1,5 +1,5 @@
 ##
-Hello and welcome!  First and foremost, a small disclaimer. Tis is an unofficial Ixia project repository. 
+Hello and welcome!  First and foremost, a small disclaimer. This is an unofficial Ixia project repository. 
 This repository contains IxNetwork and IxLoad ReST API Python modules and sample scripts to demonstrate the ReST API usage.
 
 For everything else on Ixia automation, visit: [http://www.ixiaautomation.com](http://www.ixiaautomation.com)
